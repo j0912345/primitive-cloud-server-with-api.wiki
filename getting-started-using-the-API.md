@@ -16,4 +16,4 @@ the get_var() function also needs the name of the variable you want to get.
   
 (don't worry, I remembered to add the "☁ " prefix when looking up variables in **the API it's self, not the python implementation**)
   
-for everyone else, I'll explain how to do this after I'm done eating and have time to finish writing this
+for everyone else, I'll finish writing this soon
