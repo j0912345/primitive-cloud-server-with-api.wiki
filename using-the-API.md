@@ -34,5 +34,5 @@ breakdown of a request:
     * api.get.var: get a cloud variable in the project with the id <project_id> (see args)
     args:
         * name: the name of the cloud variable to get.
-        * project_id: the id of the project which has the cloud variable you want to get.
+        * project_id: the id of the project which has the cloud variable you want to get.  
 (not finished yet, I'll add more later)
