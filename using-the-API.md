@@ -17,7 +17,7 @@ the get_var() function also needs the name of the variable you want to get.
 (don't worry, I remembered to add the "☁ " prefix when looking up variables in **the API it's self, not the python implementation**)
   
 ### for everyone else not using python here are the details:
-breakdown of a request:
+### breakdown of a request:
 * it needs to be json
 * it needs a "method" key. the value under this key must be one of the following depending on what you want to do.  
 (also, these will get secured in the future. mainly deleting, setting, and renaming variables.)
