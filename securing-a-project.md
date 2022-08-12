@@ -1,7 +1,10 @@
 # how to secure variables:  
-to secure a project, (yes it will be per project because that way i don't need to add a login system to the cloud var server)  
-it needs to have a cloud variable called "_____PRIVATE_API_SERVER_PROJECT_OWNER_FOR_MAKING_API_KEYS".  
+to secure a project, (yes it will be per project because that way I don't need to add a login system to the cloud variable server)  
+it needs to have a few cloud variables with specific names. here is the list:  
+* `_____PRIVATE_API_SERVER_THIS_PROJECT_OWNER_USER_ID_FOR_MAKING_API_KEYS`: set this to your user id.  
+* `_____PRIVATE_API_SERVER_THIS_PROJECT_VARS_READABLE_IN_API`: if API users can read variables from your project **without a key**. set to 0 for false, 1 for true.  
+* `_____PRIVATE_API_SERVER_THIS_PROJECT_VARS_WRITEABLE_IN_API`: if API users can set variables in your project **without a key**. set to 0 for false, 1 for true.  
 
-this will have the user id cookie of the project's owner. you can get your user cookie id by going to:  
-http://<server ip/server cloud server is hosted on>/get_user_cookie_id/
-(unfinished, I'll add more text later)
+you can get your user cookie id by going to:  
+`http://<server ip/server domain name>/get_user_id/`
+(unfinished, I'll add more text later once I finish making the system)
